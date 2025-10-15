@@ -1,0 +1,77 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+  background-color: #f5f5f5;
+  color: #333;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 600px;
+  margin: 40px auto;
+}
+
+/* ===== TITLES ===== */
+h1 {
+  color: #0077cc;
+}
+
+/* ===== PROFILE IMAGE ===== */
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 20px;
+  border: 3px solid #0077cc;
+}
+
+/* ===== BLUE BUTTON ===== */
+.btn-blue {
+  display: inline-block;
+  background-color: #0077cc;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin: 10px;
+}
+.btn-blue:hover {
+  background-color: #005fa3;
+}
+
+/* ===== WHITE CARD ===== */
+.card-white {
+  background-color: white;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.card-white h2 {
+  color: #0077cc;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.list-inline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.list-inline li {
+  display: inline;
+  margin: 0 10px;
+}
+.list-inline a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+.list-inline a:hover {
+  text-decoration: underline;
+}
